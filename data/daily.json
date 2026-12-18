@@ -51,6 +51,6 @@
     "2026-12-16": {"app":{"checks":6,"up":6,"degraded":0,"down":0,"median":399,"downMin":0},"api":{"checks":6,"up":6,"degraded":0,"down":0,"median":574,"downMin":0},"site":{"checks":6,"up":6,"degraded":0,"down":0,"median":225,"downMin":0}},
     "2026-12-17": {"app":{"checks":5,"up":5,"degraded":0,"down":0,"median":603,"downMin":0},"api":{"checks":5,"up":5,"degraded":0,"down":0,"median":745,"downMin":0},"site":{"checks":5,"up":5,"degraded":0,"down":0,"median":288,"downMin":0}},
     "2026-12-18": {"app":{"checks":7,"up":7,"degraded":0,"down":0,"median":666,"downMin":0},"api":{"checks":7,"up":7,"degraded":0,"down":0,"median":478,"downMin":0},"site":{"checks":7,"up":7,"degraded":0,"down":0,"median":330,"downMin":0}},
-    "2026-12-19": {"app":{"checks":2,"up":2,"degraded":0,"down":0,"median":668,"downMin":0},"api":{"checks":2,"up":2,"degraded":0,"down":0,"median":720,"downMin":0},"site":{"checks":2,"up":2,"degraded":0,"down":0,"median":320,"downMin":0}}
+    "2026-12-19": {"app":{"checks":3,"up":3,"degraded":0,"down":0,"median":476,"downMin":0},"api":{"checks":3,"up":3,"degraded":0,"down":0,"median":611,"downMin":0},"site":{"checks":3,"up":3,"degraded":0,"down":0,"median":283,"downMin":0}}
   }
 }
